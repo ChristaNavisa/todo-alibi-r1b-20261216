@@ -8,8 +8,9 @@ ENTRY = (
 
 
 def main():
+    # Write the one-line entry exactly as authored, with no trailing newline.
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(ENTRY)
 
 
